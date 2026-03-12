@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mon Pti' Budget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>MON PTI' BUDGET</h1>
+    </header>
+
+    <main class="app-main">
+      <!-- Colonne de gauche -->
+      <section class="left-column">
+        <!-- Revenu -->
+        <div class="card revenu-card">
+          <div class="card-header">
+            <h2>Mon revenu (€)</h2>
+            <button class="btn-secondary">MODIFIER</button>
+          </div>
+          <p class="revenu-value">2 005,00 €</p>
+        </div>
+
+        <!-- Reste à vivre / Total dépenses -->
+        <div class="card resume-card">
+          <div class="resume-item">
+            <span class="label">Reste à vivre</span>
+            <span class="value positif">1 905,00 €</span>
+          </div>
+          <div class="resume-item">
+            <span class="label">Total Dépenses</span>
+            <span class="value negatif">100,00 €</span>
+          </div>
+        </div>
+
+        <!-- Alertes système -->
+        <div class="card alert-card">
+          <h2>Alertes système</h2>
+          <div class="alert-tile ok">
+            <strong>Tout va bien :</strong>
+            <span>Ton budget est équilibré ce mois-ci.</span>
+          </div>
+        </div>
+
+        <!-- Répartition des dépenses -->
+        <div class="card repartition-card">
+          <div class="card-header">
+            <h2>Répartition des dépenses</h2>
+          </div>
+          <div class="repartition-content">
+            <!-- Placeholder graphique -->
+            <div class="chart-placeholder">
+              Graphique
+            </div>
+            <div class="repartition-list">
+              <div class="repartition-item">
+                <span class="dot dot-green"></span>
+                <span class="cat-name">Nourriture</span>
+                <span class="cat-amount">100,00 €</span>
+                <span class="cat-percent">5,0%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Colonne de droite -->
+      <section class="right-column">
+        <!-- Formulaire déclaration dépense -->
+        <div class="card form-card">
+          <h2>DÉCLARER UNE DÉPENSE</h2>
+          <p class="form-help">
+            Utilise ce formulaire pour ajouter une nouvelle transaction. Toutes les valeurs sont calculées après la validation.
+          </p>
+
+          <form class="expense-form">
+            <div class="form-group">
+              <label for="date">DATE</label>
+              <input type="date" id="date" value="2026-01-29">
+            </div>
+
+            <div class="form-group">
+              <label for="montant">MONTANT (€)</label>
+              <input type="number" id="montant" value="0" min="0" step="0.01">
+            </div>
+
+            <div class="form-group">
+              <label for="categorie">CATÉGORIE</label>
+              <select id="categorie">
+                <option>Loyer / Logement</option>
+                <option>Nourriture</option>
+                <option>Transport</option>
+                <option>Loisirs</option>
+                <option>Shopping</option>
+                <option>Autre</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn-primary">
+              VALIDER ET CALCULER
+            </button>
+          </form>
+        </div>
+
+        <!-- Historique des dépenses -->
+        <div class="card history-card">
+          <h2>Historique des dépenses</h2>
+
+          <table class="history-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Catégorie</th>
+                <th>Montant</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2026-01-29</td>
+                <td>Nourriture</td>
+                <td>100,00 €</td>
+                <td><button class="btn-link">Supprimer</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
